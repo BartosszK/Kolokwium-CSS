@@ -1,0 +1,175 @@
+/* Podstawowe style i reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Nawigacja */
+header {
+    background-color: #212529;
+    color: white;
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container, .container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffc107;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.nav-links a:hover {
+    color: #ffc107;
+}
+
+/* Sekcja powitalna (Hero) z nowym tłem z Picsum */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/id/42/1920/1080') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 200px 20px 150px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+.btn {
+    background-color: #ffc107;
+    color: #212529;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #e0a800;
+}
+
+/* Sekcja Usług */
+.section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #6c757d;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+.services-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.service-item {
+    flex: 1;
+    min-width: 280px;
+    padding: 20px;
+}
+
+.service-icon {
+    font-size: 3rem;
+    color: white;
+    background-color: #ffc107;
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.service-item h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.service-item p {
+    color: #6c757d;
+}
+
+/* Dodatkowa sekcja z obrazkiem */
+.image-section {
+    padding: 40px 20px 80px 20px;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.image-text h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #212529;
+}
+
+.image-text p {
+    color: #6c757d;
+}
+
+/* Stopka */
+footer {
+    background-color: #212529;
+    text-align: center;
+    padding: 30px;
+    color: #adb5bd;
+}
